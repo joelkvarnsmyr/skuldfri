@@ -10,7 +10,7 @@ Misslyckade labb är lika värdefulla som lyckade. Ett labb som visar att något
 
 | Steg | Var | Vad som krävs |
 |---|---|---|
-| 1. **Idé** | [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) | Inget. Alla idéer är välkomna |
+| 1. **Idé** | [Idéparken](../ideer/), [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) | Inget. Alla idéer är välkomna |
 | 2. **Förslag** | [forslag/](../forslag/) | Idén beskriven enligt [mallen](../forslag/MALL.md): problem, idé, för vem, risker |
 | 3. **Utforskning** | `labb/<namn>/` | En README enligt [labbmallen](MALL.md): vilken fråga, hur, vem håller i det |
 | 4. **Resultat** | `labb/<namn>/RAPPORT.md` | En kort [rapport](RAPPORT-MALL.md): vad fungerade, vad inte, vad vi lärde oss |
