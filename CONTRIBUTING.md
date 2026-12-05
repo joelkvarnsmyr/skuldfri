@@ -10,7 +10,7 @@ Tack för att du vill hjälpa till. Det här projektet bygger på att människor
 
 ## Facebook och GitHub
 
-I [Facebook-gruppen](https://www.facebook.com/share/g/1NMNVQJi5g/) pratar vi och stöttar varandra. Här på GitHub samlar vi det som ska leva vidare: behov, förslag, utvärderingar och kunskap. Har en bra idé kommit upp i gruppen? Lägg in den här som en issue, eller be en samordnare göra det.
+I [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) pratar vi och stöttar varandra. Här på GitHub samlar vi det som ska leva vidare: behov, förslag, utvärderingar och kunskap. Har en bra idé kommit upp i gruppen? Lägg in den här som en issue, eller be en samordnare göra det.
 
 ## Fyra sätt att bidra
 

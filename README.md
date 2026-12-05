@@ -32,7 +32,7 @@ Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker at
 
 Mer i [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Två platser, två roller:** i [Facebook-gruppen](https://www.facebook.com/share/g/1NMNVQJi5g/) pratar vi, delar erfarenheter och peppar varandra. Här på GitHub samlar vi förslag, utvärderingar och underlag, så att inget försvinner i flödet. Prata med oss i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i gruppen.
+**Två platser, två roller:** i [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) pratar vi, delar erfarenheter och peppar varandra. Här på GitHub samlar vi förslag, utvärderingar och underlag, så att inget försvinner i flödet. Prata med oss i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i gruppen.
 
 ## Det vi redan vet
 
