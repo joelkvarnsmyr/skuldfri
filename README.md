@@ -60,6 +60,8 @@ Det finns ingen knapp som hämtar alla ens skulder. Banker har API (Open Banking
 
 Har du ett bättre förslag? Det är precis det vi letar efter.
 
+Förslagen handlar om hur ett stöd skulle kunna fungera. Vilka vägar som redan finns i dag, från god man och skuldsanering till jobbstöd och spärrar mot spel, har vi börjat samla i ett utkast till [verktygslåda](kunskap/verktygslada.md). Hjälp oss göra den bättre.
+
 ## Principer
 
 *Ett första utkast till principer. Diskutera dem gärna, de är tänkta att formas av communityn.*
