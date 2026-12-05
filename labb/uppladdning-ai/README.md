@@ -3,7 +3,7 @@
 **Läge:** Öppet, söker deltagare
 **Håller i det:** söker någon
 **Förslag:** [04 Uppladdning](../../forslag/04-uppladdning.md)
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [#9](https://github.com/joelkvarnsmyr/skuldfri/issues/9)
 
 ## Frågan
 1. Hur bra tolkar en AI-modell kravbrev, påminnelser, Kronofogdens utdrag och kreditupplysningar till en strukturerad skuldlista?
