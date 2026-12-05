@@ -6,6 +6,8 @@
 
 **Ett öppet, ideellt community-projekt som utforskar hur människor kan få verklig hjälp ur skuldfällan.**
 
+🌐 **Läs allt som webbplats, även på mobilen:** [joelkvarnsmyr.github.io/skuldfri](https://joelkvarnsmyr.github.io/skuldfri/)
+
 Hundratusentals människor i Sverige lever med skulder hos Kronofogden och inkassobolag. Många har slutat öppna kuverten. Inte för att de inte bryr sig, utan för att det är för tungt. Stödet som finns förutsätter ofta att man själv orkar samla papper, logga in på fem olika ställen, ringa, skriva brev och hålla koll på svarsfrister. Det är precis det man inte orkar när man ligger back.
 
 Vår vision är något i stil med *Lyxfällan*, fast som ett stöd som finns där hela vägen: som samlar alla skulder på ett ställe, gör en plan, sköter kontakten med borgenärer tillsammans med personen och coachar fram till målet. Utan kommersiella intressen.
