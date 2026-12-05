@@ -17,4 +17,13 @@ Tipsa om en tjänst med mallen [Liknande tjänst](https://github.com/joelkvarnsm
 
 ## Kartläggning
 
-En första genomgång pågår och läggs in här när den är klar.
+**[Första kartläggningen, december 2026](kartlaggning-2026-12.md)**: offentligt, ideellt och kommersiellt stöd i Sverige, Norden och internationellt, öppen källkod, mönster för vad som fungerar och brister, och frågor till communityt. Varje påstående är märkt som kontrollerat eller antaget.
+
+Några slutsatser:
+
+- **Gapet är inte information, det är ork och ombud.** Nästan allt stöd i Sverige bygger på att personen själv ringer, loggar in och skriver brev.
+- **Frivilliga uppgörelser fungerar knappt i dag**, och de flesta som söker skuldsanering har inte fått rådgivning först.
+- **Det mest framgångsrika exemplet utomlands är ideellt och gör jobbet åt användaren**: Upsolve i USA.
+- **Utsatta personer faller bort i digitala kanaler.** En människa behöver finnas med.
+
+Hittar du fel eller saknar något? Öppna en issue eller skicka en pull request.
