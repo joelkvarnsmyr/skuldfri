@@ -66,6 +66,8 @@ Förslagen handlar om hur ett stöd skulle kunna fungera. Vilka vägar som redan
 
 *Ett första utkast till principer. Diskutera dem gärna, de är tänkta att formas av communityn.*
 
+Varför vi gör det här, och för vem, står i [manifestet](MANIFEST.md), som är ett utkast för alla att påverka. Principerna är hur det blir i praktiken:
+
 1. **Personen bestämmer.** Inget görs utan uttryckligt samtycke, och allt ska gå att ångra och radera.
 2. **Den som har det tyngst sätter ribban.** Om en lösning kräver att personen orkar mycket, är den inte bra nog.
 3. **Olika människor, olika vägar.** Det finns inte en lösning som passar alla.
