@@ -30,7 +30,9 @@ Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker at
 | Vet hur en myndighet eller ett inkassobolag fungerar | Rapportera om en [källa](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml) |
 | Designer, skribent, UX-person | Hjälp oss tänka på den som är som tröttast |
 
-Mer i [CONTRIBUTING.md](CONTRIBUTING.md). Prata med oss i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i Facebook-gruppen *(länk kommer)*.
+Mer i [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**Två platser, två roller:** i [Facebook-gruppen](https://www.facebook.com/share/g/1NMNVQJi5g/) pratar vi, delar erfarenheter och peppar varandra. Här på GitHub samlar vi förslag, utvärderingar och underlag, så att inget försvinner i flödet. Prata med oss i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i gruppen.
 
 ## Det vi redan vet
 

@@ -8,6 +8,10 @@ Tack för att du vill hjälpa till. Det här projektet bygger på att människor
 - **Var snäll.** Skulder är förknippade med skam. Ingen här ska behöva skämmas. Se [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 - **Vi bygger ingen tjänst än.** Vi utforskar och utvärderar. Det är okej att föreslå något som kanske inte går, så länge vi får veta varför.
 
+## Facebook och GitHub
+
+I [Facebook-gruppen](https://www.facebook.com/share/g/1NMNVQJi5g/) pratar vi och stöttar varandra. Här på GitHub samlar vi det som ska leva vidare: behov, förslag, utvärderingar och kunskap. Har en bra idé kommit upp i gruppen? Lägg in den här som en issue, eller be en samordnare göra det.
+
 ## Fyra sätt att bidra
 
 ### 1. Beskriv ett behov
