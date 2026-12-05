@@ -14,6 +14,8 @@ Misslyckade labb är lika värdefulla som lyckade. Ett labb som visar att något
 | 4. **Resultat** | `labb/<namn>/RAPPORT.md` | En kort [rapport](RAPPORT-MALL.md): vad fungerade, vad inte, vad vi lärde oss |
 | 5. **Beslut** | [Beslutsloggen](../kunskap/beslut.md) | Gå vidare, ändra, parkera eller lägga ner |
 
+Var varje idé och labb befinner sig syns på [projekttavlan](https://github.com/users/joelkvarnsmyr/projects/26).
+
 Flera får gärna utforska samma problem på olika sätt samtidigt. Alla labb utvärderas mot samma [kriterier](../forslag/utvarderingskriterier.md) så att de går att jämföra.
 
 ## Pågående labb

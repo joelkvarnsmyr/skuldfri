@@ -24,6 +24,8 @@ Resultatet av fas 0 är ett gemensamt, välgrundat underlag för vad som är vä
 
 Flera får utforska samma problem parallellt, och allt jämförs mot samma [kriterier](forslag/utvarderingskriterier.md). Läs mer i [labb/README.md](labb/README.md).
 
+📋 **[Projekttavlan](https://github.com/users/joelkvarnsmyr/projects/26)** visar var varje idé, förslag och labb befinner sig just nu.
+
 ## Hur du kan bidra
 
 Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker att skriva i en issue eller diskussion.

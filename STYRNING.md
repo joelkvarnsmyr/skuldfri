@@ -18,7 +18,7 @@ Samordnare just nu: [@joelkvarnsmyr](https://github.com/joelkvarnsmyr). Fler sam
 
 ## Hur vi håller ordning
 
-Alla idéer, förslag och labb finns på en gemensam tavla i GitHub Projects med kolumnerna **Idé, Förslag, Utforskas, Utvärderad** och **Parkerad**. Samordnarna flyttar korten och ser till att varje labb har någon som håller i det. En idés väg beskrivs i [labb/README.md](labb/README.md).
+Alla idéer, förslag och labb finns på en gemensam [tavla i GitHub Projects](https://github.com/users/joelkvarnsmyr/projects/26) med kolumnerna **Idé, Förslag, Utforskas, Utvärderad** och **Parkerad**. Samordnarna flyttar korten och ser till att varje labb har någon som håller i det. En idés väg beskrivs i [labb/README.md](labb/README.md).
 
 ## Hur beslut tas
 
