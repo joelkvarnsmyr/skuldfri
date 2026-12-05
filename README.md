@@ -60,6 +60,8 @@ Har du ett bättre förslag? Det är precis det vi letar efter.
 
 ## Principer
 
+Varför vi gör det här, och för vem, står i [manifestet](MANIFEST.md). Principerna är hur det blir i praktiken:
+
 1. **Personen bestämmer.** Inget görs utan uttryckligt samtycke, och allt ska gå att ångra och radera.
 2. **Den som har det tyngst sätter ribban.** Om en lösning kräver att personen orkar mycket, är den inte bra nog.
 3. **Olika människor, olika vägar.** Det finns inte en lösning som passar alla.
