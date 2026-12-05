@@ -1,5 +1,9 @@
 # Hur projektet styrs
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/STYRNING.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
+*Även styrningen är ett utkast. Den är skriven för att projektet ska kunna komma igång, och ska formas om tillsammans med communityn när fler är med.*
+
 ## Ideellt och öppet
 
 Projektet drivs ideellt och har inga kommersiella intressen. Allt som tas fram här är öppet och fritt att använda enligt [licensen](README.md#licens). Frågor om finansiering, bidrag och eventuell förening tas upp längre fram, öppet i en diskussion.

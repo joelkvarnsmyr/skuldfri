@@ -1,5 +1,7 @@
 # Brevmallar
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/kunskap/brevmallar.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 > **Utkast, inte granskade av jurist.** Använd på egen risk. Hjälp oss förbättra dem med en issue märkt `juridik`.
 
 Fyra mallar som täcker det mesta av kontakten med borgenärer. Mall 1 och 2 erkänner inte skulden, vilket är avsiktligt.

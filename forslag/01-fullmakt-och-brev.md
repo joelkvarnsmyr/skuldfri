@@ -1,5 +1,7 @@
 # 01. Fullmakt och brev
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/01-fullmakt-och-brev.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Utkast
 **Diskussion:** [#5](https://github.com/joelkvarnsmyr/skuldfri/issues/5), [#6](https://github.com/joelkvarnsmyr/skuldfri/issues/6)
 

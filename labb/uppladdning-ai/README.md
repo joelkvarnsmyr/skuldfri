@@ -1,5 +1,7 @@
 # Labb: Uppladdning med AI-tolkning
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/labb/uppladdning-ai/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Öppet, söker deltagare
 **Håller i det:** söker någon
 **Förslag:** [04 Uppladdning](../../forslag/04-uppladdning.md)

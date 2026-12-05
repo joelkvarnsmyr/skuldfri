@@ -1,5 +1,7 @@
 # Behov
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/behov/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Människor i skuld är olika, och en lösning som fungerar för en kan stänga ute en annan. Här samlar vi behov, så att varje [förslag](../forslag/) kan prövas mot verkliga människors situationer.
 
 Behov kommer från egna erfarenheter, från rådgivare och från forskning. Inget här beskriver en verklig person. Har du ett behov att lägga till? Använd mallen [Behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml).

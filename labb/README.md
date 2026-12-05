@@ -1,5 +1,7 @@
 # Labb 🧪
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/labb/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Här utforskar vi idéer i praktiken: små prototyper och proof of concept som ska svara på en konkret fråga. Ett labb är **inte** början på en produkt. Det är ett sätt att ta reda på om något går, för vem, och till vilket pris.
 
 Misslyckade labb är lika värdefulla som lyckade. Ett labb som visar att något inte fungerar sparar alla andra tid, så det sparas och redovisas.

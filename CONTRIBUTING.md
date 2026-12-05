@@ -1,8 +1,12 @@
 # Så bidrar du
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/CONTRIBUTING.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Tack för att du vill hjälpa till. Det här projektet bygger på att människor med olika erfarenheter tänker tillsammans: de som själva har haft skulder, utvecklare, jurister, rådgivare, designers och nyfikna.
 
 ## Det viktigaste först
+
+- **Allt är utkast.** Varje text, förslag och princip här är ett första försök och öppen för ändring. Du behöver inte be om lov för att tycka annorlunda. Se [Så föreslår du en ändring](#så-föreslår-du-en-ändring).
 
 - **Dela aldrig personuppgifter.** Inte dina egna, inte någon annans. Inga personnummer, ärendenummer, skärmbilder från Mina sidor, brev eller kontoutdrag. Se [SECURITY.md](SECURITY.md).
 - **Var snäll.** Skulder är förknippade med skam. Ingen här ska behöva skämmas. Se [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
@@ -36,6 +40,14 @@ Hoppa in i ett pågående [labb](labb/) eller starta ett eget med [labbmallen](l
 2. Samordnarna sätter etiketter, ställer följdfrågor och kopplar ihop liknande idéer.
 3. När något är moget skrivs det in i repot, av dig via en pull request eller av en samordnare.
 4. Beslut om riktning tas öppet i en diskussion, se [STYRNING.md](STYRNING.md).
+
+## Så föreslår du en ändring
+
+Det här gäller alla dokument, även README, principerna, bidragsguiden och styrningen.
+
+1. **Säg det bara.** Skriv i en [issue](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose), i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i Facebook-gruppen. En samordnare hjälper till att föra in det.
+2. **Ändra själv.** Klicka *Föreslå en ändring* högst upp i dokumentet, eller pennikonen på GitHub. Skriv din ändring och spara, så skapas en pull request. Du behöver inte kunna Git.
+3. **Granskning.** Någon annan än du läser igenom och kommenterar. Små förbättringar läggs in direkt. Ändringar av principer eller styrning diskuteras först, och beslutet skrivs in i [beslutsloggen](kunskap/beslut.md).
 
 ## Skriva i repot
 

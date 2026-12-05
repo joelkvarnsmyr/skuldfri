@@ -1,5 +1,7 @@
 # Labb: Webbläsartillägg
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/labb/webblasartillagg/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Öppet, söker deltagare
 **Håller i det:** söker någon, hör av dig i [#7](https://github.com/joelkvarnsmyr/skuldfri/issues/7)
 **Förslag:** [03 Webbläsartillägg](../../forslag/03-webblasartillagg.md)

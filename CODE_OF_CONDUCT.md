@@ -1,5 +1,7 @@
 # Uppförandekod
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/CODE_OF_CONDUCT.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Det här projektet handlar om något som många bär på i tysthet. Därför är det viktigt att alla känner sig trygga här.
 
 ## Vi förväntar oss att du

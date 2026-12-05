@@ -1,5 +1,7 @@
 # Juridik
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/kunskap/juridik.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Regler som påverkar hur människor i skuld kan få stöd, och frågor vi behöver hjälp med. **Inget här är juridisk rådgivning.** Är du jurist eller juriststudent? Vi behöver dig.
 
 ## Det vi vet

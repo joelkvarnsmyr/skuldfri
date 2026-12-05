@@ -1,5 +1,7 @@
 # Liknande tjänster och lösningar
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/landskap/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Vad finns redan, i Sverige och utomlands? Vad fungerar, vad fungerar inte, och varför? Vi vill lära av andra innan vi föreslår något nytt, och helst hänvisa till det som redan fungerar.
 
 Tipsa om en tjänst med mallen [Liknande tjänst](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=liknande-tjanst.yml). Varje tjänst får en egen fil enligt [mallen](MALL.md).

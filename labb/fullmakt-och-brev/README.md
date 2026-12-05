@@ -1,5 +1,7 @@
 # Labb: Fullmakt och brev
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/labb/fullmakt-och-brev/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Öppet, söker deltagare
 **Håller i det:** @joelkvarnsmyr tills någon tar över
 **Förslag:** [01 Fullmakt och brev](../../forslag/01-fullmakt-och-brev.md)
