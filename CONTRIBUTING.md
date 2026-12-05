@@ -20,6 +20,9 @@ I [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) pratar v
 
 ## Fem sätt att bidra
 
+### 0. Släpp en idé 💡
+Inga krav, ingen mall. Skriv en [lös idé](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=ide.yml) med en mening, eller säg den i Facebook-gruppen. Idéerna samlas i [idéparken](ideer/).
+
 ### 1. Beskriv ett behov
 Vad var svårt? Vad hade hjälpt? Vem riskerar att hamna utanför en digital lösning? Använd mallen [Behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml). Godkända behov samlas i [behov/](behov/).
 
@@ -62,6 +65,7 @@ Det här gäller alla dokument, även README, principerna, bidragsguiden och sty
 
 | Etikett | Betyder |
 |---|---|
+| `idé` | En lös idé, steget före förslag |
 | `behov` | Ett behov eller en erfarenhet |
 | `förslag` | Ett förslag på lösning |
 | `utvärdering` | Granskning av ett förslag |

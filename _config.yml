@@ -52,6 +52,7 @@ exclude:
 
 # Namn på mapparna, som de visas i webbplatsens brödsmulor
 mappar:
+  ideer: Idéer
   behov: Behov
   forslag: Förslag
   landskap: Landskap

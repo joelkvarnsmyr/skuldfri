@@ -26,7 +26,7 @@ Resultatet av fas 0 är ett gemensamt, välgrundat underlag för vad som är vä
 
 ### En idés väg
 
-**Idé** (Diskussioner eller Facebook) → **Förslag** ([forslag/](forslag/)) → **Labb** ([labb/](labb/)) → **Rapport** → **Beslut** ([beslutsloggen](kunskap/beslut.md))
+**Idé** ([ideer/](ideer/), Diskussioner eller Facebook) → **Förslag** ([forslag/](forslag/)) → **Labb** ([labb/](labb/)) → **Rapport** → **Beslut** ([beslutsloggen](kunskap/beslut.md))
 
 Flera får utforska samma problem parallellt, och allt jämförs mot samma [kriterier](forslag/utvarderingskriterier.md). Läs mer i [labb/README.md](labb/README.md).
 
@@ -38,6 +38,7 @@ Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker at
 
 | Du är… | Så kan du bidra |
 |---|---|
+| Har en idé, stor eller liten | Släpp den i [idéparken](ideer/). En mening räcker, inga krav |
 | Har egen erfarenhet av skulder | Beskriv ett [behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml): vad var svårast, vad hade hjälpt? Dela aldrig personuppgifter. |
 | Utvecklare eller tekniker | Hoppa in i ett [labb](labb/), lämna ett [förslag](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml), eller utvärdera ett befintligt mot [kriterierna](forslag/utvarderingskriterier.md) |
 | Jurist, juriststudent, budget- och skuldrådgivare | Hjälp oss med de [öppna juridiska frågorna](kunskap/juridik.md) |

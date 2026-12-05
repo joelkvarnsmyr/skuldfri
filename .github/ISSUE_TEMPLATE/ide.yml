@@ -1,0 +1,11 @@
+name: 💡 Lös idé
+description: Ingen mall, inga krav. En mening räcker.
+labels: ["idé"]
+body:
+  - type: textarea
+    id: ide
+    attributes:
+      label: Din idé
+      description: Skriv som du vill. Dela inga personuppgifter.
+    validations:
+      required: true
