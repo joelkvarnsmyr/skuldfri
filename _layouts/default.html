@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'sv' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F4D45">
+  <meta name="robots" content="index, follow">
+  {% seo %}
+  <link rel="preload" href="{{ '/assets/fonts/figtree-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231F4D45'/><path d='M8 22h16' stroke='%23E0A458' stroke-width='4' stroke-linecap='round'/></svg>">
+</head>
+<body class="{% if page.url == '/' %}start{% endif %}{% if page.verktyg %} verktygssida{% endif %}">
+  <a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+
+  <div class="utkastband" role="note">
+    <div class="ram">
+      <span class="utkastetikett">Utkast</span>
+      <span>Allt här är ett första försök som communityt formar tillsammans.</span>
+      {% if page.path and page.url != '/' %}<a href="https://github.com/{{ site.repo }}/edit/{{ site.branch }}/{{ page.path }}">Föreslå en ändring</a>{% else %}<a href="{{ '/CONTRIBUTING.html' | relative_url }}">Så bidrar du</a>{% endif %}
+    </div>
+  </div>
+
+  <header class="sidhuvud">
+    <div class="ram">
+      <a class="logga" href="{{ '/' | relative_url }}" aria-label="Skuldfri, till startsidan">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1F4D45"/><path d="M8 22h16" stroke="#E0A458" stroke-width="4" stroke-linecap="round"/></svg>
+        <span>Skuldfri</span>
+      </a>
+      <nav aria-label="Huvudmeny">
+        <ul>
+          {% assign vl = site.pages | where: "path", "kunskap/verktygslada.md" | first %}
+          {% if vl %}<li><a href="{{ vl.url | relative_url }}">Verktygslådan</a></li>{% endif %}
+          {% assign mf = site.pages | where: "path", "MANIFEST.md" | first %}
+          {% if mf %}<li><a href="{{ mf.url | relative_url }}">Manifest</a></li>{% endif %}
+          <li><a href="{{ '/README.html' | relative_url }}">Om projektet</a></li>
+          <li><a href="{{ '/CONTRIBUTING.html' | relative_url }}">Var med</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innehall" class="ram">
+    {% if page.url != '/' %}
+    <nav class="smula" aria-label="Du är här">
+      <a href="{{ '/' | relative_url }}">Start</a>
+      {% assign delar = page.path | split: '/' %}
+      {% if delar.size > 1 %}
+        {% assign mapp = delar | first %}
+        <span aria-hidden="true">›</span> <a href="{{ '/' | append: mapp | append: '/' | relative_url }}">{{ site.mappar[mapp] | default: mapp }}</a>
+      {% endif %}
+    </nav>
+    {% endif %}
+
+    <article class="innehall">
+      {{ content }}
+    </article>
+
+    {% if page.url != '/' and page.path %}
+    <aside class="forma" aria-label="Var med och forma texten">
+      <h2>Tycker du något om den här texten?</h2>
+      <p>Den är ett utkast. Det finns inget rätt sätt att tycka till, och du behöver inte kunna något tekniskt.</p>
+      <ul class="knappar">
+        <li><a class="knapp" href="{{ site.facebook }}">Säg det i Facebook-gruppen</a></li>
+        <li><a class="knapp sekundar" href="https://github.com/{{ site.repo }}/issues/new/choose">Skriv ett ärende på GitHub</a></li>
+        <li><a class="knapp sekundar" href="https://github.com/{{ site.repo }}/edit/{{ site.branch }}/{{ page.path }}">Ändra texten direkt</a></li>
+      </ul>
+      <p class="liten"><a href="https://github.com/{{ site.repo }}/commits/{{ site.branch }}/{{ page.path }}">Se vem som har ändrat vad</a> · <a href="https://github.com/{{ site.repo }}/blob/{{ site.branch }}/{{ page.path }}">Visa på GitHub</a></p>
+    </aside>
+    {% endif %}
+  </main>
+
+  <footer class="sidfot">
+    <div class="ram">
+      <p class="hjalp"><strong>Behöver du hjälp med dina skulder nu?</strong> Kommunens budget- och skuldrådgivning är gratis och har tystnadsplikt. <a href="https://konsumentverket.se/kommunal-verksamhet/alla-bus?letter=A">Hitta din kommuns rådgivare</a>. Mår du riktigt dåligt, ring Självmordslinjen 90101 eller 112.</p>
+      <p>Skuldfri är ett öppet, ideellt community-projekt utan kommersiella intressen. Det här är inte juridisk rådgivning. Texterna får delas enligt <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.sv">CC BY-SA 4.0</a>.</p>
+      <p><a href="{{ site.facebook }}">Facebook-gruppen</a> · <a href="https://github.com/{{ site.repo }}">GitHub</a> · <a href="{{ site.tavla }}">Projekttavlan</a> · <a href="{{ '/CODE_OF_CONDUCT.html' | relative_url }}">Uppförandekod</a> · <a href="{{ '/SECURITY.html' | relative_url }}">Integritet och säkerhet</a></p>
+      <p class="liten">Sidan använder inga kakor och ingen spårning.</p>
+    </div>
+  </footer>
+
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>

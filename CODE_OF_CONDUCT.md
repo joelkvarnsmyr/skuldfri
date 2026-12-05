@@ -1,3 +1,5 @@
+---
+---
 # Uppförandekod
 
 > 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/CODE_OF_CONDUCT.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).

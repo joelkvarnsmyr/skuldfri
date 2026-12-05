@@ -1,0 +1,98 @@
+---
+layout: default
+title: Skuldfri
+description: Ett öppet, ideellt community-projekt som utforskar hur människor kan få verklig hjälp ur skuldfällan. Allt här är utkast.
+---
+{% comment %}
+  Startsidan. Den innehåller bara korta ingångar. Själva texterna hämtas från markdown-filerna i repot,
+  så att varje text bara finns på ett ställe. Ändra texterna där, inte här.
+{% endcomment %}
+{% assign vl = site.pages | where: "path", "kunskap/verktygslada.md" | first %}
+{% assign mf = site.pages | where: "path", "MANIFEST.md" | first %}
+
+<section class="hjalte">
+  <p class="overrubrik">Ett öppet community-projekt</p>
+  <h1>Vägar ut ur skulderna, som vi hittar tillsammans</h1>
+  <p class="ingress">Skuldfri samlar kunskap, verktyg och erfarenheter för den som har skulder och inte riktigt orkar. Det är ideellt, utan kommersiella intressen, och allt här är utkast som du får vara med och forma.</p>
+  <ul class="knappar">
+    {% if vl %}<li><a class="knapp" href="{{ vl.url | relative_url }}">Öppna verktygslådan</a></li>{% endif %}
+    <li><a class="knapp sekundar" href="{{ site.facebook }}">Gå med i Facebook-gruppen</a></li>
+  </ul>
+</section>
+
+<section class="utkastruta" aria-labelledby="utkast-rubrik">
+  <h2 id="utkast-rubrik">Allt här är utkast</h2>
+  <p>Texterna, förslagen och principerna är ett första försök, skrivet för att ha något att börja prata om. Inget är färdigt eller beslutat. Ser du något som är fel, saknas eller skaver? Säg det. Längst ner på varje sida finns knappar för att tycka till eller ändra texten direkt.</p>
+</section>
+
+<section aria-labelledby="borja-rubrik">
+  <h2 id="borja-rubrik">Börja här</h2>
+  <div class="kort-rutnat stora">
+    {% if vl %}
+    <a class="kort framhavt" href="{{ vl.url | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">🧰</span>
+      <span class="kort-titel">Verktygslådan</span>
+      <span class="kort-text">Vägar ut ur skulderna som redan finns i Sverige, från gratis skuldrådgivning och god man till digital post och skuldsanering. Med vad varje väg passar för och inte.</span>
+    </a>
+    {% endif %}
+    {% if mf %}
+    <a class="kort" href="{{ mf.url | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">🌱</span>
+      <span class="kort-titel">Manifestet</span>
+      <span class="kort-text">Vad vi tror på: att angripa orsaken och inte bara symptomet, och att stödet finns för den som vill och är redo.</span>
+    </a>
+    {% endif %}
+    <a class="kort" href="{{ '/README.html' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">🧭</span>
+      <span class="kort-titel">Om projektet</span>
+      <span class="kort-text">Varför Skuldfri finns, var vi är just nu och vilka principer vi försöker följa.</span>
+    </a>
+  </div>
+</section>
+
+<section aria-labelledby="utforska-rubrik">
+  <h2 id="utforska-rubrik">Det vi utforskar</h2>
+  <p>Vi bygger ingen tjänst än. Just nu tar vi tillsammans reda på vad som behövs och vad som är möjligt.</p>
+  <div class="kort-rutnat">
+    <a class="kort" href="{{ '/behov/' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">💬</span>
+      <span class="kort-titel">Behov</span>
+      <span class="kort-text">Människor i skuld är olika. Vad behöver den som inte orkar, som bara har mobil eller som skäms?</span>
+    </a>
+    <a class="kort" href="{{ '/forslag/' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">💡</span>
+      <span class="kort-titel">Förslag</span>
+      <span class="kort-text">Idéer om hur stödet skulle kunna fungera, med för- och nackdelar.</span>
+    </a>
+    <a class="kort" href="{{ '/landskap/' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">🗺️</span>
+      <span class="kort-titel">Landskap</span>
+      <span class="kort-text">Liknande tjänster i Sverige och utomlands, och vad vi kan lära av dem.</span>
+    </a>
+    <a class="kort" href="{{ '/kunskap/' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">📚</span>
+      <span class="kort-titel">Kunskap</span>
+      <span class="kort-text">Hur Kronofogden, inkasso och lagen fungerar, med källor. Plus brevmallar och beslut.</span>
+    </a>
+    <a class="kort" href="{{ '/labb/' | relative_url }}">
+      <span class="kort-ikon" aria-hidden="true">🧪</span>
+      <span class="kort-titel">Labb</span>
+      <span class="kort-text">Små experiment som svarar på en fråga. De redovisas även när de misslyckas.</span>
+    </a>
+    <a class="kort" href="{{ site.tavla }}">
+      <span class="kort-ikon" aria-hidden="true">📋</span>
+      <span class="kort-titel">Projekttavlan</span>
+      <span class="kort-text">Var varje idé, förslag och labb befinner sig just nu. Öppnas på GitHub.</span>
+    </a>
+  </div>
+</section>
+
+<section class="var-med" aria-labelledby="varmed-rubrik">
+  <h2 id="varmed-rubrik">Var med</h2>
+  <p>Du behöver inte kunna något tekniskt. Egen erfarenhet av skulder är lika värdefull som kunskap om juridik eller kod. Dela aldrig personuppgifter, varken dina egna eller någon annans.</p>
+  <ul class="knappar">
+    <li><a class="knapp" href="{{ site.facebook }}">Prata i Facebook-gruppen</a></li>
+    <li><a class="knapp sekundar" href="https://github.com/{{ site.repo }}/issues/new/choose">Lämna ett förslag på GitHub</a></li>
+    <li><a class="knapp sekundar" href="{{ '/CONTRIBUTING.html' | relative_url }}">Så bidrar du</a></li>
+  </ul>
+</section>
