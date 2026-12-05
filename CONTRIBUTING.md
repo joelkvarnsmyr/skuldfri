@@ -12,7 +12,7 @@ Tack för att du vill hjälpa till. Det här projektet bygger på att människor
 
 I [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) pratar vi och stöttar varandra. Här på GitHub samlar vi det som ska leva vidare: behov, förslag, utvärderingar och kunskap. Har en bra idé kommit upp i gruppen? Lägg in den här som en issue, eller be en samordnare göra det.
 
-## Fyra sätt att bidra
+## Fem sätt att bidra
 
 ### 1. Beskriv ett behov
 Vad var svårt? Vad hade hjälpt? Vem riskerar att hamna utanför en digital lösning? Använd mallen [Behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml). Godkända behov samlas i [behov/](behov/).
@@ -23,7 +23,10 @@ En idé om hur något skulle kunna lösas: tekniskt, juridiskt eller mänskligt.
 ### 3. Utvärdera
 Ta ett befintligt förslag och granska det mot [utvärderingskriterierna](forslag/utvarderingskriterier.md). Skriv utvärderingen som en kommentar på förslagets issue, eller som en pull request till förslagets fil. Ett litet experiment som svarar på en konkret fråga (”går inloggningen igenom från en molnserver?”) är välkommet, men redovisa vad du testade och mot vad. Testa bara mot dina egna konton.
 
-### 4. Kartlägg
+### 4. Utforska i ett labb 🧪
+Hoppa in i ett pågående [labb](labb/) eller starta ett eget med [labbmallen](labb/MALL.md). Ett labb har en tydlig fråga, en person som håller i det, och avslutas med en kort rapport, även om det misslyckas. Läs [reglerna för alla labb](labb/README.md#regler-för-alla-labb) först.
+
+### 5. Kartlägg
 - [Liknande tjänster](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=liknande-tjanst.yml): appar, tjänster och projekt i Sverige och utomlands. Samlas i [landskap/](landskap/).
 - [Källor](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml): hur en myndighet, ett kreditupplysningsbolag eller ett inkassobolag fungerar i praktiken. Samlas i [kunskap/](kunskap/).
 
@@ -48,6 +51,7 @@ Ta ett befintligt förslag och granska det mot [utvärderingskriterierna](forsla
 | `behov` | Ett behov eller en erfarenhet |
 | `förslag` | Ett förslag på lösning |
 | `utvärdering` | Granskning av ett förslag |
+| `labb` | Ett experiment eller en prototyp |
 | `liknande-tjänst` | En befintlig tjänst att lära av |
 | `källa` | Hur en myndighet eller ett företag fungerar |
 | `juridik` | Behöver juridisk bedömning |

@@ -1,0 +1,38 @@
+name: Labb
+description: Föreslå eller starta ett experiment eller en prototyp
+labels: ["labb"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ett labb svarar på en konkret fråga. Läs [reglerna för alla labb](https://github.com/joelkvarnsmyr/skuldfri/blob/main/labb/README.md#regler-för-alla-labb): aldrig riktiga personuppgifter, bara egna konton, inget kringgående av skydd, bara läsning.
+  - type: textarea
+    id: fraga
+    attributes:
+      label: Vilken fråga ska labbet svara på?
+    validations:
+      required: true
+  - type: input
+    id: forslag
+    attributes:
+      label: Vilket förslag hör det till?
+      description: Länk till forslag/ eller en issue, om det finns.
+  - type: textarea
+    id: upplagg
+    attributes:
+      label: Upplägg
+      description: Hur tänker du testa? Vilka verktyg, vilken testdata?
+    validations:
+      required: true
+  - type: textarea
+    id: grans
+    attributes:
+      label: Gränser
+      description: Vad gör labbet inte?
+  - type: checkboxes
+    id: regler
+    attributes:
+      label: Regler
+      options:
+        - label: Jag har läst reglerna för labb och följer dem
+          required: true

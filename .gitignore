@@ -1,0 +1,16 @@
+# Skydd mot att riktiga uppgifter hamnar i repot av misstag
+.env
+.env.*
+*.har
+*.cookies
+cookies.json
+storage-state*.json
+sessions/
+data/
+skarmbilder/
+screenshots/
+*.log
+node_modules/
+__pycache__/
+.venv/
+.DS_Store

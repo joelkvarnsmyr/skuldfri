@@ -14,8 +14,15 @@ Vi är i **fas 0: utforska och utvärdera.** Innan något byggs vill vi tillsamm
 2. **Vilka lösningar är möjliga?** Tekniska och juridiska förslag på hur det skulle kunna gå till, med för- och nackdelar. → [forslag/](forslag/)
 3. **Vad finns redan?** Vilka liknande tjänster, appar och stöd finns i Sverige och utomlands, och varför fungerar de, eller inte? → [landskap/](landskap/)
 4. **Hur ser verkligheten ut?** Hur Kronofogden, Skatteverket, kreditupplysningen och inkassobolagen faktiskt fungerar, och vad lagen säger. → [kunskap/](kunskap/)
+5. **Vad håller i praktiken?** Små prototyper och experiment som svarar på en konkret fråga, och som redovisas även när de misslyckas. → [labb/](labb/) 🧪
 
-Resultatet av fas 0 är ett gemensamt, välgrundat underlag för vad som är värt att bygga, för vem, och hur. Små tekniska experiment är välkomna, men bara som ett sätt att svara på en fråga, inte som början på en produkt.
+Resultatet av fas 0 är ett gemensamt, välgrundat underlag för vad som är värt att bygga, för vem, och hur. Experimenten i labben är till för att svara på frågor, inte början på en produkt.
+
+### En idés väg
+
+**Idé** (Diskussioner eller Facebook) → **Förslag** ([forslag/](forslag/)) → **Labb** ([labb/](labb/)) → **Rapport** → **Beslut** ([beslutsloggen](kunskap/beslut.md))
+
+Flera får utforska samma problem parallellt, och allt jämförs mot samma [kriterier](forslag/utvarderingskriterier.md). Läs mer i [labb/README.md](labb/README.md).
 
 ## Hur du kan bidra
 
@@ -24,7 +31,7 @@ Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker at
 | Du är… | Så kan du bidra |
 |---|---|
 | Har egen erfarenhet av skulder | Beskriv ett [behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml): vad var svårast, vad hade hjälpt? Dela aldrig personuppgifter. |
-| Utvecklare eller tekniker | Lämna ett [förslag](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml), eller utvärdera ett befintligt mot [kriterierna](forslag/utvarderingskriterier.md) |
+| Utvecklare eller tekniker | Hoppa in i ett [labb](labb/), lämna ett [förslag](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml), eller utvärdera ett befintligt mot [kriterierna](forslag/utvarderingskriterier.md) |
 | Jurist, juriststudent, budget- och skuldrådgivare | Hjälp oss med de [öppna juridiska frågorna](kunskap/juridik.md) |
 | Känner till en app, tjänst eller ett projekt | Tipsa om en [liknande tjänst](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=liknande-tjanst.yml) |
 | Vet hur en myndighet eller ett inkassobolag fungerar | Rapportera om en [källa](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml) |
