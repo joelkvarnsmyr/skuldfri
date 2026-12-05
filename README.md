@@ -56,6 +56,8 @@ Det finns ingen knapp som hämtar alla ens skulder. Banker har API (Open Banking
 
 Har du ett bättre förslag? Det är precis det vi letar efter.
 
+Förslagen handlar om hur ett stöd skulle kunna fungera. Vilka vägar som redan finns i dag, från god man och skuldsanering till jobbstöd och spärrar mot spel, har vi samlat i [verktygslådan](kunskap/verktygslada.md).
+
 ## Principer
 
 1. **Personen bestämmer.** Inget görs utan uttryckligt samtycke, och allt ska gå att ångra och radera.
