@@ -1,6 +1,8 @@
 # Verktygslådan: vägar ut ur skulderna
 
-*En samlad lista över de verktyg som faktiskt finns i Sverige för den som har skulder. Sammanställd 2026-12-05. Hjälp oss hålla den aktuell.*
+> **📝 UTKAST, version 0.1 (2026-12-05).** Det här är ett första utkast som communityt ska forma tillsammans. Inget här är färdigt eller beslutat. Urvalet, ordningen och beskrivningarna är förslag att ifrågasätta. Saknas ett verktyg, är något fel, eller har du egen erfarenhet av ett av dem? Säg till i en [issue](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml), i [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) eller med en pull request.
+
+*En samlad lista över de verktyg som finns i Sverige för den som har skulder.*
 
 > **Det här är inte juridisk rådgivning.** Listan är till för att communityt ska kunna vägleda rätt och veta vad som finns. Regler och belopp ändras. Den som behöver hjälp i sitt eget ärende ska vända sig till kommunens budget- och skuldrådgivning, som är gratis och har tystnadsplikt.
 
@@ -283,4 +285,4 @@ Hjälp oss med de här. Öppna en [issue med källa](https://github.com/joelkvar
 
 ## Bidra
 
-Saknas ett verktyg, eller har något ändrats? Skriv en [issue](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml) eller en pull request. Ange alltid källa och datum, och märk med ✅ eller 🟡. Dela aldrig uppgifter om en verklig person.
+Listan är ett utkast och blir bara bra om fler är med. Saknas ett verktyg, eller har något ändrats? Skriv en [issue](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml) eller en pull request. Ange alltid källa och datum, och märk med ✅ eller 🟡. Dela aldrig uppgifter om en verklig person.
