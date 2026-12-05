@@ -1,6 +1,8 @@
 # Beslut
 
-Beslut som tagits i projektet, med datum och länk till diskussionen. Se [STYRNING.md](../STYRNING.md) för hur beslut tas.
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/kunskap/beslut.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
+Beslut som tagits i projektet, med datum och länk till diskussionen. Besluten nedan från starten togs av initiativtagaren för att komma igång. De är preliminära tills communityn har haft chans att pröva dem, och kan tas upp igen när som helst. Se [STYRNING.md](../STYRNING.md) för hur beslut tas.
 
 | Datum | Beslut | Diskussion |
 |---|---|---|

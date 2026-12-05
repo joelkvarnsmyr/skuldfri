@@ -1,5 +1,7 @@
 # Kartläggning: tjänster och lösningar för skuldsatta
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/landskap/kartlaggning-2026-12.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 *Underlag för communityt. Sammanställt 2026-12-05. Ingenting här är byggt eller beslutat, det är en karta att diskutera utifrån.*
 
 **Så här läser du dokumentet.** Varje påstående är märkt:

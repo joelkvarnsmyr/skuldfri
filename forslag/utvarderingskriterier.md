@@ -1,5 +1,7 @@
 # Utvärderingskriterier
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/utvarderingskriterier.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Alla förslag granskas mot samma frågor, så att de går att jämföra. Ge varje kriterium ett omdöme (**bra / oklart / dåligt**) och en kort motivering. Skilj på vad du vet, tror och har testat.
 
 ## För personen

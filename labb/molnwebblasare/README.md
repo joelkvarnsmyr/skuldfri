@@ -1,5 +1,7 @@
 # Labb: Molnwebbläsare
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/labb/molnwebblasare/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Öppet, söker deltagare
 **Håller i det:** @joelkvarnsmyr tills någon tar över
 **Förslag:** [02 Molnwebbläsare](../../forslag/02-molnwebblasare.md)

@@ -1,5 +1,7 @@
 # 03. Webbläsartillägg
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/03-webblasartillagg.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Utkast
 **Diskussion:** [#7](https://github.com/joelkvarnsmyr/skuldfri/issues/7)
 

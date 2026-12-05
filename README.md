@@ -1,5 +1,7 @@
 # Skuldfri
 
+> 📝 **Allt i det här repot är utkast.** Texterna, förslagen, principerna och till och med hur projektet styrs är ett första försök, skrivet för att ha något att börja prata om. Det är communityn som formar det vidare. Se [Allt är utkast](#allt-är-utkast) nedan.
+
 **Ett öppet, ideellt community-projekt som utforskar hur människor kan få verklig hjälp ur skuldfällan.**
 
 Hundratusentals människor i Sverige lever med skulder hos Kronofogden och inkassobolag. Många har slutat öppna kuverten. Inte för att de inte bryr sig, utan för att det är för tungt. Stödet som finns förutsätter ofta att man själv orkar samla papper, logga in på fem olika ställen, ringa, skriva brev och hålla koll på svarsfrister. Det är precis det man inte orkar när man ligger back.
@@ -58,7 +60,11 @@ Det finns ingen knapp som hämtar alla ens skulder. Banker har API (Open Banking
 
 Har du ett bättre förslag? Det är precis det vi letar efter.
 
+Förslagen handlar om hur ett stöd skulle kunna fungera. Vilka vägar som redan finns i dag, från god man och skuldsanering till jobbstöd och spärrar mot spel, har vi börjat samla i ett utkast till [verktygslåda](kunskap/verktygslada.md). Hjälp oss göra den bättre.
+
 ## Principer
+
+*Ett första utkast till principer. Diskutera dem gärna, de är tänkta att formas av communityn.*
 
 Varför vi gör det här, och för vem, står i [manifestet](MANIFEST.md), som är ett utkast för alla att påverka. Principerna är hur det blir i praktiken:
 
@@ -75,6 +81,18 @@ Varför vi gör det här, och för vem, står i [manifestet](MANIFEST.md), som �
 Allt här är publikt. Lägg **aldrig** upp personnummer, ärendenummer, namn på borgenärer kopplade till en person, skärmbilder från Mina sidor, brev eller kontoutdrag. Inte ens dina egna. Berätta gärna om erfarenheter, men i allmänna termer. Läs [SECURITY.md](SECURITY.md).
 
 **Behöver du hjälp med dina skulder just nu?** Det här projektet ger ingen rådgivning. Kontakta kommunens budget- och skuldrådgivning via [Konsumentverket](https://www.konsumentverket.se/) eller [Kronofogden](https://www.kronofogden.se/). Den är gratis och har tystnadsplikt.
+
+## Allt är utkast
+
+Det som finns här skrevs för att ha något att börja med, inte för att vara färdigt. Inget är bestämt i förväg: inte förslagen, inte principerna, inte strukturen, inte ens namnet eller hur projektet styrs. Om något känns fel, saknas eller kan sägas bättre är det precis det vi vill höra.
+
+**Så föreslår du en ändring:**
+
+- **Enklast:** skriv vad du tycker i en [issue](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose), i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/). Du behöver inte formulera om texten själv.
+- **Direkt i texten:** varje dokument har en länk *Föreslå en ändring* högst upp. Den öppnar filen för redigering på GitHub och gör en pull request åt dig.
+- **Större förändringar**, som att ändra en princip eller hur projektet styrs, tas upp i en diskussion först så att fler hinner säga sitt.
+
+Ett dokument slutar vara utkast först när communityn har granskat det och ett beslut har skrivits in i [beslutsloggen](kunskap/beslut.md).
 
 ## Hur projektet styrs
 

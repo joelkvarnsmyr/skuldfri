@@ -1,5 +1,7 @@
 # Källor för uppgifter om skulder
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/kunskap/kallor.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Var finns uppgifterna om en persons skulder, och hur kommer man åt dem? Kontrollerat i december 2026 om inget annat anges. Hjälp oss hålla listan aktuell med en [källrapport](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml).
 
 **Kort sagt:** nästan inget går att hämta automatiskt för en privatperson. Det enda riktiga API:et är bankdata via Open Banking. Myndigheternas e-tjänster kräver personens egen BankID-inloggning. Allt annat går att begära ut skriftligt.

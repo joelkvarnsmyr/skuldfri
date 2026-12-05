@@ -1,5 +1,7 @@
 # 06. Stöd inför skuldsanering
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/06-skuldsanering.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Utkast
 **Diskussion:** [starta en](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml)
 

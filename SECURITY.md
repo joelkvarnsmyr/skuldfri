@@ -1,5 +1,7 @@
 # Säkerhet och integritet
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/SECURITY.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 ## Lägg aldrig upp personuppgifter
 
 Allt i det här repot är publikt och sparas för alltid i historiken, även om det tas bort senare. Lägg därför aldrig upp:

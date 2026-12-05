@@ -1,5 +1,7 @@
 # Förslag
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/README.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 Här samlas förslag på hur människor i skuld skulle kunna få hjälp: tekniska, juridiska och mänskliga. Ett förslag är inte ett beslut. Det är en idé som vi granskar tillsammans.
 
 ## Så funkar det

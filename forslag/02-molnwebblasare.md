@@ -1,5 +1,7 @@
 # 02. Molnwebbläsare
 
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/02-molnwebblasare.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+
 **Läge:** Utkast, kontroversiellt
 **Diskussion:** [#3](https://github.com/joelkvarnsmyr/skuldfri/issues/3), [#4](https://github.com/joelkvarnsmyr/skuldfri/issues/4)
 
