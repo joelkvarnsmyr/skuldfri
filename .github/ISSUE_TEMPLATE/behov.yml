@@ -1,0 +1,42 @@
+name: Behov eller erfarenhet
+description: Berätta vad som är svårt, eller vad som hade hjälpt
+labels: ["behov"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tack för att du delar. **Skriv inga personuppgifter**: inga namn, personnummer, ärendenummer, belopp kopplade till dig eller namn på dina borgenärer. Allt här är publikt.
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situationen
+      description: Beskriv situationen i allmänna termer. Till exempel "har bara mobil och orkar inte öppna post".
+    validations:
+      required: true
+  - type: textarea
+    id: svart
+    attributes:
+      label: Vad är svårt?
+    validations:
+      required: true
+  - type: textarea
+    id: hjalp
+    attributes:
+      label: Vad hade hjälpt?
+  - type: dropdown
+    id: kalla
+    attributes:
+      label: Var kommer behovet ifrån?
+      options:
+        - Egen erfarenhet
+        - Någon jag står nära
+        - Jag arbetar med det (rådgivare, socialtjänst, annat)
+        - Forskning eller rapport
+        - Annat
+  - type: checkboxes
+    id: integritet
+    attributes:
+      label: Integritet
+      options:
+        - label: Jag har inte skrivit några personuppgifter
+          required: true

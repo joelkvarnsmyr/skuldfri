@@ -1,0 +1,38 @@
+name: Liknande tjänst
+description: Tipsa om en tjänst, app eller ett projekt vi kan lära av
+labels: ["liknande-tjänst"]
+body:
+  - type: input
+    id: namn
+    attributes:
+      label: Namn och länk
+    validations:
+      required: true
+  - type: dropdown
+    id: typ
+    attributes:
+      label: Typ
+      options:
+        - Offentlig
+        - Ideell
+        - Kommersiell
+        - Öppen källkod
+        - Vet inte
+  - type: textarea
+    id: vad
+    attributes:
+      label: Vad gör den?
+    validations:
+      required: true
+  - type: textarea
+    id: bra
+    attributes:
+      label: Vad fungerar bra?
+  - type: textarea
+    id: daligt
+    attributes:
+      label: Vad fungerar inte, eller kan skada?
+  - type: textarea
+    id: lara
+    attributes:
+      label: Vad kan vi lära oss?

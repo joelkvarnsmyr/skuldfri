@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Fråga eller diskutera fritt
+    url: https://github.com/joelkvarnsmyr/skuldfri/discussions
+    about: Har du en fråga eller en lös tanke? Starta en diskussion.
+  - name: Behöver du hjälp med dina skulder just nu?
+    url: https://www.konsumentverket.se/
+    about: Projektet ger ingen rådgivning. Kommunernas budget- och skuldrådgivning är gratis och har tystnadsplikt.

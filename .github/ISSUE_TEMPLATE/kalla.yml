@@ -1,0 +1,32 @@
+name: Källa
+description: Hur en myndighet, ett kreditupplysningsbolag eller ett inkassobolag fungerar i praktiken
+labels: ["källa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beskriv hur det fungerar i allmänhet. **Inga skärmbilder från Mina sidor, inga brev, inga ärendenummer.**
+  - type: input
+    id: kalla
+    attributes:
+      label: Vilken myndighet eller vilket företag?
+    validations:
+      required: true
+  - type: textarea
+    id: uppgifter
+    attributes:
+      label: Vilka uppgifter finns där?
+  - type: textarea
+    id: atkomst
+    attributes:
+      label: Hur kommer man åt dem?
+      description: Inloggning, skriftlig begäran, fullmakt, API? Vad krävs?
+    validations:
+      required: true
+  - type: textarea
+    id: kalla-info
+    attributes:
+      label: Hur vet du det?
+      description: Länk till källa, eller "testat själv" med datum.
+    validations:
+      required: true

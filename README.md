@@ -1,0 +1,72 @@
+# Skuldfri
+
+**Ett öppet, ideellt community-projekt som utforskar hur människor kan få verklig hjälp ur skuldfällan.**
+
+Hundratusentals människor i Sverige lever med skulder hos Kronofogden och inkassobolag. Många har slutat öppna kuverten. Inte för att de inte bryr sig, utan för att det är för tungt. Stödet som finns förutsätter ofta att man själv orkar samla papper, logga in på fem olika ställen, ringa, skriva brev och hålla koll på svarsfrister. Det är precis det man inte orkar när man ligger back.
+
+Vår vision är något i stil med *Lyxfällan*, fast som ett stöd som finns där hela vägen: som samlar alla skulder på ett ställe, gör en plan, sköter kontakten med borgenärer tillsammans med personen och coachar fram till målet. Utan kommersiella intressen.
+
+## Vi bygger ingen tjänst än
+
+Vi är i **fas 0: utforska och utvärdera.** Innan något byggs vill vi tillsammans ta reda på:
+
+1. **Vilka behov finns?** Människor i skuld är olika. Vad behöver den som inte orkar, den som bara har mobil, den som saknar BankID, den med ADHD, den som skäms, den som har ett eget företag? → [behov/](behov/)
+2. **Vilka lösningar är möjliga?** Tekniska och juridiska förslag på hur det skulle kunna gå till, med för- och nackdelar. → [forslag/](forslag/)
+3. **Vad finns redan?** Vilka liknande tjänster, appar och stöd finns i Sverige och utomlands, och varför fungerar de, eller inte? → [landskap/](landskap/)
+4. **Hur ser verkligheten ut?** Hur Kronofogden, Skatteverket, kreditupplysningen och inkassobolagen faktiskt fungerar, och vad lagen säger. → [kunskap/](kunskap/)
+
+Resultatet av fas 0 är ett gemensamt, välgrundat underlag för vad som är värt att bygga, för vem, och hur. Små tekniska experiment är välkomna, men bara som ett sätt att svara på en fråga, inte som början på en produkt.
+
+## Hur du kan bidra
+
+Du behöver inte vara utvecklare, och du behöver inte kunna Git. Det räcker att skriva i en issue eller diskussion.
+
+| Du är… | Så kan du bidra |
+|---|---|
+| Har egen erfarenhet av skulder | Beskriv ett [behov](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=behov.yml): vad var svårast, vad hade hjälpt? Dela aldrig personuppgifter. |
+| Utvecklare eller tekniker | Lämna ett [förslag](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml), eller utvärdera ett befintligt mot [kriterierna](forslag/utvarderingskriterier.md) |
+| Jurist, juriststudent, budget- och skuldrådgivare | Hjälp oss med de [öppna juridiska frågorna](kunskap/juridik.md) |
+| Känner till en app, tjänst eller ett projekt | Tipsa om en [liknande tjänst](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=liknande-tjanst.yml) |
+| Vet hur en myndighet eller ett inkassobolag fungerar | Rapportera om en [källa](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml) |
+| Designer, skribent, UX-person | Hjälp oss tänka på den som är som tröttast |
+
+Mer i [CONTRIBUTING.md](CONTRIBUTING.md). Prata med oss i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions) eller i Facebook-gruppen *(länk kommer)*.
+
+## Det vi redan vet
+
+Det finns ingen knapp som hämtar alla ens skulder. Banker har API (Open Banking), men Kronofogden, Skatteverket, kreditupplysningen och inkassobolagen kräver att personen själv loggar in med BankID eller begär ut uppgifterna skriftligt. Det är därför de första förslagen handlar om just inhämtning:
+
+| Förslag | Idé | Läge |
+|---|---|---|
+| [Fullmakt och brev](forslag/01-fullmakt-och-brev.md) | Personen skriver under en gång, sedan begärs allt ut skriftligt och svaren bevakas | Mest lovande, långsamt |
+| [Molnwebbläsare](forslag/02-molnwebblasare.md) | Personen loggar in med BankID i en strömmad webbläsare, uppgifterna läses av | Kontroversiellt, ska utvärderas |
+| [Webbläsartillägg](forslag/03-webblasartillagg.md) | Ett tillägg läser av sidan när personen är inloggad i sin egen webbläsare | Ska utvärderas |
+| [Uppladdning](forslag/04-uppladdning.md) | Skärmbilder och PDF:er som AI tolkar | Enkelt, men kräver ork |
+| [Open Banking](forslag/05-open-banking.md) | Transaktioner via bankens API med samtycke | Tillståndsfråga |
+| [Skuldsanering](forslag/06-skuldsanering.md) | Från kartläggning till färdigt underlag för ansökan | Eget spår |
+
+Har du ett bättre förslag? Det är precis det vi letar efter.
+
+## Principer
+
+1. **Personen bestämmer.** Inget görs utan uttryckligt samtycke, och allt ska gå att ångra och radera.
+2. **Den som har det tyngst sätter ribban.** Om en lösning kräver att personen orkar mycket, är den inte bra nog.
+3. **Olika människor, olika vägar.** Det finns inte en lösning som passar alla.
+4. **Aldrig röra pengar.** Stödet ska berätta vad som ska betalas, inte betala.
+5. **Integritet först.** Skulduppgifter är känsliga och kan användas mot människor.
+6. **Öppet med riskerna.** Vi utvärderar även känsliga idéer, och redovisar riskerna öppet i stället för att gömma dem.
+7. **Komplettera, inte konkurrera.** Kommunernas budget- och skuldrådgivning är gratis och bra. Det vi tar fram ska hjälpa folk dit, inte förbi.
+
+## Dela aldrig personuppgifter här
+
+Allt här är publikt. Lägg **aldrig** upp personnummer, ärendenummer, namn på borgenärer kopplade till en person, skärmbilder från Mina sidor, brev eller kontoutdrag. Inte ens dina egna. Berätta gärna om erfarenheter, men i allmänna termer. Läs [SECURITY.md](SECURITY.md).
+
+**Behöver du hjälp med dina skulder just nu?** Det här projektet ger ingen rådgivning. Kontakta kommunens budget- och skuldrådgivning via [Konsumentverket](https://www.konsumentverket.se/) eller [Kronofogden](https://www.kronofogden.se/). Den är gratis och har tystnadsplikt.
+
+## Hur projektet styrs
+
+Projektet drivs ideellt. Samordnarna håller ihop arbetet, sammanfattar och tar beslut om riktning, men förslag och idéer kan komma från vem som helst. Läs mer i [STYRNING.md](STYRNING.md).
+
+## Licens
+
+Texter, utvärderingar och mallar: [CC BY-SA 4.0](LICENSE). Eventuell kod i experiment: [AGPL-3.0](LICENSE-kod). Det betyder att allt som tas fram här förblir öppet, även om någon bygger vidare på det.

@@ -1,0 +1,35 @@
+name: Förslag
+description: En idé om hur något skulle kunna lösas
+labels: ["förslag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Alla förslag är välkomna, även de som kanske inte går. Vi bygger inga tjänster än, utan utvärderar idéer. Läs gärna [utvärderingskriterierna](https://github.com/joelkvarnsmyr/skuldfri/blob/main/forslag/utvarderingskriterier.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vilket problem löser förslaget?
+    validations:
+      required: true
+  - type: textarea
+    id: ide
+    attributes:
+      label: Idén
+      description: Hur skulle det fungera, sett från personen som behöver hjälp?
+    validations:
+      required: true
+  - type: textarea
+    id: vem
+    attributes:
+      label: Vem passar det för, och vem inte?
+      description: Tänk på mobil, BankID, ork, språk och tillgänglighet.
+  - type: textarea
+    id: risker
+    attributes:
+      label: Risker och osäkerheter
+  - type: textarea
+    id: pröva
+    attributes:
+      label: Hur kan det prövas?
+      description: Ett litet experiment, en fråga till en myndighet, något att läsa på om.
