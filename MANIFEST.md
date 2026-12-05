@@ -1,5 +1,7 @@
 # Manifest
 
+> **Utkast.** Det här är ett första förslag, inte en färdig text. Manifestet ska formas av alla som är med i projektet. Tycker du att något saknas, skaver eller är fel, säg det i [Diskussioner](https://github.com/joelkvarnsmyr/skuldfri/discussions), i [Facebook-gruppen](https://www.facebook.com/groups/1651111325870775/) eller i en issue.
+
 Skulder är sällan själva problemet. De är ett symptom.
 
 Bakom en skuld finns nästan alltid något annat. En inkomst som inte räcker. En vardag utan struktur. Sjukdom, ett beroende, en separation, en affär som gick snett. Eller kuvert som fick ligga kvar för att det var för tungt att öppna dem. Om man bara tar hand om skulden och lämnar resten som det var, kommer skulden tillbaka. Då har man inte hjälpt människan. Man har bara hjälpt ett system att gå ett varv till innan det havererar igen.
