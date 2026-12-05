@@ -26,7 +26,8 @@ Varje verktyg beskrivs på samma sätt: **vad det är**, **passar när**, **pass
 | Situationen | Börja med | Sedan kanske |
 |---|---|---|
 | Orkar inte öppna post, har tappat greppet helt | [Kommunens skuldrådgivning](#1-kommunal-budget--och-skuldrådgivning), [en betrodd person med fullmakt](#5-fullmakt-till-en-betrodd-person) | [God man](#6-god-man) om det inte räcker |
-| ADHD, depression eller annan psykisk ohälsa gör att räkningar blir liggande | [Personligt ombud](#2-personligt-ombud), [boendestöd](#8-boendestöd-och-kognitiva-hjälpmedel), [automatisera betalningar](#9-automatisera-det-som-går) | [God man](#6-god-man) |
+| ADHD, depression eller annan psykisk ohälsa gör att räkningar blir liggande | [Personligt ombud](#2-personligt-ombud), [boendestöd](#8-boendestöd-och-kognitiva-hjälpmedel), [automatisera](#h-digitala-verktyg-och-automatisering) | [God man](#6-god-man) |
+| Posten blir liggande, räkningar glöms bort | [Digital brevlåda](#27-digital-brevlåda), [skanning av papperspost](#28-skanning-av-papperspost), [automatiska betalningar](#29-e-faktura-med-autobetalning-och-autogiro) | [Bankappens verktyg](#31-bankappens-egna-verktyg), [budgetapp](#32-budget--och-översiktsappar) |
 | Vet inte vilka skulder man har | [Kreditupplysning och Mina sidor](#10-få-överblick-kreditupplysning-mina-sidor-och-registerutdrag) | [Begäran enligt GDPR](#10-få-överblick-kreditupplysning-mina-sidor-och-registerutdrag) till varje bolag |
 | Kan betala, men inte allt på en gång | [Avbetalningsplan direkt med borgenären](#11-avbetalningsplan-direkt-med-borgenären) | [Frivillig uppgörelse](#12-frivillig-uppgörelse-via-skuldrådgivaren) |
 | Kommer aldrig kunna betala allt | [Skuldsaneringstest och skuldrådgivning](#1-kommunal-budget--och-skuldrådgivning) | [Skuldsanering](#15-skuldsanering) |
@@ -117,9 +118,9 @@ En god man kan bland annat betala räkningar, göra en budget, ansöka om bidrag
 
 ### 9. Automatisera det som går
 
-**Vad det är:** Autogiro och e-faktura för fasta räkningar, en digital brevlåda så att posten hamnar på ett ställe, och ett separat räkningskonto dit lönen delas automatiskt. 🟡
-**Passar när:** Personen har tillräckligt med pengar men glömmer. Billigt och snabbt.
-**Passar inte när:** Pengarna inte räcker. Då kan autogiro ge övertrasseringar och avgifter.
+**Vad det är:** Att låta system göra det som annars kräver att man kommer ihåg: digital post, automatiska betalningar, påminnelser och appar som ger överblick. Det har fått en egen del längre ner: [H. Digitala verktyg och automatisering](#h-digitala-verktyg-och-automatisering).
+**Passar när:** Personen har tillräckligt med pengar men glömmer, eller inte orkar öppna posten.
+**Passar inte när:** Pengarna inte räcker. Då kan automatiska dragningar ge övertrasseringar och avgifter.
 **Kräver:** En insats en gång, gärna tillsammans med någon.
 
 ---
@@ -269,6 +270,74 @@ Skulder och självmordstankar hänger ihop. Om du eller någon du hjälper har t
 
 ---
 
+## H. Digitala verktyg och automatisering
+
+Rätt uppsatta system kan ta bort mycket av det som gör att räkningar blir liggande. Det är ofta en av de snabbaste vinsterna, särskilt vid ADHD eller utmattning. Det bästa är att sätta upp det tillsammans med någon, en gång.
+
+> **Om företagsnamn i den här delen.** Projektet är ideellt, rekommenderar inga företag och får ingen ersättning från något av dem. Namn står med som exempel på vad som finns, med kostnad och nackdelar. Priser och villkor gäller när de kontrollerades och ändras ofta. Kontrollera alltid hos tjänsten själv. Tipsa gärna om fler, även om alternativ till dem som nämns.
+
+### 27. Digital brevlåda
+
+**Vad det är:** En app dit post från myndigheter, och ofta från företag, kommer i stället för på papper. Skatteverket listar tre digitala brevlådor för privatpersoner: Billo, Kivra och Min myndighetspost. Brevlådan är gratis och man ansluter sig med e-legitimation, till exempel Mobilt BankID. ✅ ([Skatteverket](https://www.skatteverket.se/digitalbrevlada)) Min myndighetspost är avsedd för post från det offentliga, medan Kivra även tar emot post från anslutna företag. ✅ (andrahandskälla, [Quasa](https://quasa.io/sv/media/kivra-eller-min-myndighetspost-privat-post-avgor-valet))
+**Passar när:** Pappersposten är det som skrämmer. Allt hamnar på ett ställe och telefonen säger till när något kommer. Man kan se på Skatteverkets Mina sidor om man redan har en. ✅
+**Passar inte när:** Notiserna också börjar ignoreras. Ett oöppnat digitalt brev är lika oöppnat som ett papperskuvert. Då behöver någon annan hjälpa till att titta.
+**Kostnad:** Gratis. ✅
+**Nackdel:** Inte all post blir digital. Inkassobrev och papper från mindre företag kan fortsätta komma hem. 🟡
+
+### 28. Skanning av papperspost
+
+**Vad det är:** En tjänst som tar emot personens papperspost, skannar den och visar den i en app. Exempel: Billo erbjuder All Post för 79 kr/mån, där post som inte går att skanna skickas vidare till folkbokföringsadressen, och All Post+ för 149 kr/mån, där sådan post skickas dit man befinner sig. Tillfällig eftersändning kostar 698 kr för tre månader. Ingen bindningstid. ✅ ([Billo](https://billo.life/en/post-services), december 2026)
+**Passar när:** Personen inte klarar att öppna kuvert alls, eller ofta inte är hemma. Det kan vara skillnaden mellan att se ett krav i tid och att missa en svarsfrist.
+**Passar inte när:** Pengarna är mycket knappa. En månadskostnad på 79–149 kr är mycket för den som lever på marginalen.
+**Nackdel:** Personens känsliga post läses av ett företag. Det lär vara säkert hanterat, men det bör vara ett medvetet val. 🟡
+
+### 29. E-faktura med autobetalning och autogiro
+
+**Vad det är:** Med autogiro dras pengarna automatiskt på rätt dag. Med e-faktura hamnar räkningarna i internetbanken, och med autobetalning betalas de utan att man behöver godkänna varje betalning. ✅ ([Swedbank](https://www.swedbank.se/privat/kort-och-betala/betalningar/betala-rakningar.html), motsvarande finns i de flesta banker 🟡)
+**Passar när:** Fasta räkningar som hyra, el och telefon. Det minskar risken för påminnelseavgifter och inkasso.
+**Passar inte när:** Saldot är osäkert. En dragning som inte går igenom kan ge avgifter, och då behövs först en budget och ett räkningskonto (se [31](#31-bankappens-egna-verktyg)).
+**Kostnad:** Normalt gratis för den som betalar. 🟡
+
+### 30. Fakturor i Swish
+
+**Vad det är:** Från november 2026 kan anslutna företag skicka fakturor direkt till Swish. Man får en notis, granskar och godkänner med BankID. Inget dras automatiskt. De första fakturorna väntas i januari 2027. ✅ ([HurBra, nov 2026](https://hurbra.se/betala-fakturor-med-swish/))
+**Passar när:** Personen redan använder Swish och vill ha räkningarna där.
+**Passar inte när:** Man behöver automatik. Varje faktura måste godkännas. ✅ Företag kan under vissa förutsättningar ta ut fakturaavgift. ✅
+**Läge:** Nytt. Vi vet ännu inte hur många företag som ansluter.
+
+### 31. Bankappens egna verktyg
+
+**Vad det är:** De flesta bankappar har mer än man tror:
+- **Skanna räkningen** med kameran, så fylls OCR-nummer, belopp och bankgiro i automatiskt. ✅ ([Swedbank](https://www.swedbank.se/privat/kort-och-betala/betalningar/betala-rakningar.html))
+- **Schemalagda betalningar** som läggs in direkt när räkningen kommer. ✅ (Swedbank)
+- **Räkningskonto:** ett separat konto dit en stående överföring går på lönedagen, så att räkningarna alltid har täckning och resten går att spendera. 🟡
+- **Kategorisering och notiser** om saldo och köp. 🟡 Varierar mellan banker.
+- **Spärrar** mot till exempel spel eller köp utomlands. 🟡 Se även [23](#23-spärrar-mot-spel-och-nya-krediter).
+**Passar när:** Nästan alltid. Det är gratis och finns redan i telefonen.
+**Kräver:** Att någon visar hur. Ett gemensamt "sätt upp banken"-tillfälle med en vän eller en rådgivare kan vara värt mycket.
+
+### 32. Budget- och översiktsappar
+
+**Vad det är:** Appar som via Open Banking hämtar transaktioner från alla personens banker och kort, kategoriserar dem och visar prenumerationer och återkommande dragningar. Exempel: Zlantar, som beskriver sig som gratis, utan prenumerationsavgift, och som anger att den är auktoriserad av Finansinspektionen. ✅ ([App Store](https://apps.apple.com/gb/app/zlantar-all-your-finances/id1239432790), december 2026)
+**Passar när:** Personen har konton i flera banker och vill se allt på ett ställe, eller vill hitta prenumerationer att säga upp.
+**Passar inte när:** Siffrorna i sig ger ångest och personen slutar öppna appen. Då är en människa bättre än en app.
+**Nackdelar och frågor att ställa:**
+- Appen får se alla transaktioner. Det är känsliga uppgifter. ✅ (följer av hur Open Banking fungerar)
+- Hur tjänar en gratis app pengar? Visar den erbjudanden om lån eller samlingslån? Det har vi inte kontrollerat. 🟡 För den som är skuldsatt är en app som föreslår nya lån en risk.
+- Skulder hos Kronofogden och inkassobolag syns inte, bara det som går via banken. ✅ (se [källor](kallor.md))
+
+### 33. Påminnelser och rutiner
+
+**Vad det är:** Enkla system som inte kräver att man kommer ihåg: en återkommande kalenderpåminnelse "kolla posten" en gång i veckan, larm dagen före förfallodag, en fast "ekonomistund" tillsammans med en vän (att göra det tråkiga bredvid någon brukar kallas *body doubling*). 🟡 Regionen kan skriva ut kognitiva hjälpmedel, se [8](#8-boendestöd-och-kognitiva-hjälpmedel).
+**Passar när:** ADHD, utmattning eller allmän överbelastning gör att saker glöms, trots att viljan finns.
+**Kostnad:** Gratis.
+
+### Varning: betala inte räkningar med kredit
+
+Vissa tjänster låter en betala räkningar med kreditkort eller Klarna, till exempel Billo. ✅ ([Billo, FAQ](https://billo.life/en/faq), [Billo, posttjänster](https://billo.life/en/post-services)) Det är bekvämt, men för den som redan har skulder gör det en räkning till en ny kredit, ofta med avgift. Betala från ett bankkonto i stället. 🟡
+
+---
+
 ## Verktyg vi vet för lite om
 
 Hjälp oss med de här. Öppna en [issue med källa](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=kalla.yml).
@@ -282,6 +351,9 @@ Hjälp oss med de här. Öppna en [issue med källa](https://github.com/joelkvar
 | Hur fungerar rättsskyddet i hemförsäkringen vid tvist om en skuld? | Kan ge juridisk hjälp till låg kostnad |
 | Finns det studentdrivna juristjourer som hjälper med skuldfrågor? | Norges Jussbuss är en förebild, se [kartläggningen](../landskap/kartlaggning-2026-12.md) |
 | Vilka banker erbjuder spärr mot spel och köp på kredit? | Enkelt skydd som personen kan slå på själv |
+| Kan en betrodd person få läsrätt till någon annans digitala brevlåda? | Ett sätt att ha en människa i loopen utan att ta över allt |
+| Hur finansieras gratis budgetappar, och visar de låneerbjudanden? | Avgör om de är säkra att tipsa om för skuldsatta |
+| Vilka fler tjänster för posthantering, påminnelser och budget finns, och vad kostar de? | Communityt vet mer än vi |
 
 ## Bidra
 
