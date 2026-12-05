@@ -1,7 +1,7 @@
 # 01. Fullmakt och brev
 
 **Läge:** Utkast
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [#5](https://github.com/joelkvarnsmyr/skuldfri/issues/5), [#6](https://github.com/joelkvarnsmyr/skuldfri/issues/6)
 
 ## Problemet
 För att göra en plan behöver man veta vilka skulder som finns, hos vem, och hur stora de är. Att ta reda på det själv kräver inloggningar, samtal och brev till många olika bolag. Många i skuld orkar inte, och en del öppnar inte ens kuverten.

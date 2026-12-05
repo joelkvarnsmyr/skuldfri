@@ -1,7 +1,7 @@
 # 03. Webbläsartillägg
 
 **Läge:** Utkast
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [#7](https://github.com/joelkvarnsmyr/skuldfri/issues/7)
 
 ## Problemet
 Samma som för [molnwebbläsaren](02-molnwebblasare.md): uppgifterna finns på sidor som kräver personens egen inloggning.

@@ -1,7 +1,7 @@
 # 02. Molnwebbläsare
 
 **Läge:** Utkast, kontroversiellt
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [#3](https://github.com/joelkvarnsmyr/skuldfri/issues/3), [#4](https://github.com/joelkvarnsmyr/skuldfri/issues/4)
 
 > Det här förslaget är juridiskt och säkerhetsmässigt känsligt. Vi utvärderar det öppet för att det kan göra stor skillnad för den som inte orkar, och för att riskerna behöver förstås, inte gömmas.
 
