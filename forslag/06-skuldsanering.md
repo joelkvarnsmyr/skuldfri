@@ -1,7 +1,7 @@
 # 06. Stöd inför skuldsanering
 
 **Läge:** Utkast
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [starta en](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml)
 
 ## Problemet
 För den som inte kan betala sina skulder på många år är skuldsanering ofta rätt väg. Ansökan kräver att alla skulder finns med, och en skuld som glöms kan hamna utanför.

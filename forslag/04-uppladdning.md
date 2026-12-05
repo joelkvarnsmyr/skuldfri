@@ -1,7 +1,7 @@
 # 04. Uppladdning
 
 **Läge:** Utkast
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [starta en](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml)
 
 ## Idén
 Personen fotar brev, tar skärmbilder eller laddar upp PDF:er, och AI tolkar innehållet till en skuldlista.

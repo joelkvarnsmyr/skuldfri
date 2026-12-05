@@ -1,7 +1,7 @@
 # 05. Open Banking
 
 **Läge:** Utkast
-**Diskussion:** *(issue kommer)*
+**Diskussion:** [starta en](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml)
 
 ## Idén
 Personen godkänner med BankID att kontodata läses via bankens API. Transaktionerna visar inkomster, utgifter och betalningar till borgenärer, och avslöjar skulder som inte syns i kreditupplysningen.
