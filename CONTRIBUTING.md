@@ -1,3 +1,5 @@
+---
+---
 # Så bidrar du
 
 > 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/CONTRIBUTING.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).

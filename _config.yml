@@ -1,0 +1,62 @@
+# Inställningar för webbplatsen (GitHub Pages).
+# Webbplatsen bygger direkt på markdown-filerna i repot, så varje text finns bara på ett ställe.
+# Ändrar du en text i repot ändras webbplatsen automatiskt.
+
+title: Skuldfri
+description: Ett öppet, ideellt community-projekt som utforskar hur människor kan få verklig hjälp ur skuldfällan. Allt är utkast.
+lang: sv
+baseurl: /skuldfri
+url: https://joelkvarnsmyr.github.io
+
+repo: joelkvarnsmyr/skuldfri
+branch: main
+facebook: https://www.facebook.com/groups/1651111325870775/
+tavla: https://github.com/users/joelkvarnsmyr/projects/26
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: false
+
+titles_from_headings:
+  strip_title: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: kunskap/verktygslada.md
+    values:
+      verktyg: true
+
+exclude:
+  - .github/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - "**/testdata/"
+
+# Namn på mapparna, som de visas i webbplatsens brödsmulor
+mappar:
+  behov: Behov
+  forslag: Förslag
+  landskap: Landskap
+  kunskap: Kunskap
+  labb: Labb
+
+optional_front_matter:
+  remove_originals: true

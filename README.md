@@ -1,3 +1,5 @@
+---
+---
 # Skuldfri
 
 > 📝 **Allt i det här repot är utkast.** Texterna, förslagen, principerna och till och med hur projektet styrs är ett första försök, skrivet för att ha något att börja prata om. Det är communityn som formar det vidare. Se [Allt är utkast](#allt-är-utkast) nedan.
