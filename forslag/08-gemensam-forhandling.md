@@ -36,13 +36,25 @@ Communityt skulle kunna samla pengar till engångsbelopp för ackord. Ett ackord
 ### 7. Samarbete i stället för konkurrens
 JAK Medlemsbank visar att en medlemsägd bank går att driva i Sverige. Att starta en egen bank är inte rimligt, men samtal med medlemsbanker, sparbanker och kommunernas budget- och skuldrådgivning om ett gemensamt "program" kan vara det.
 
+## Anonymisering av utfall
+Hävstång 1 och 5 bygger på att många delar sina erfarenheter. Det är känsliga uppgifter, och en enda läcka kan skada både personen och förtroendet för hela projektet. Därför gäller detta, som utgångspunkt för diskussion:
+
+- **Samla så lite som möjligt.** Borgenär, typ av skuld, beloppsintervall, accepterad nivå i procent, ungefär hur lång tid det tog och vilket år. Aldrig namn, personnummer, adress, ärendenummer, exakta belopp eller datum, eller fritext om livet.
+- **Grova kategorier.** Belopp i intervall (till exempel under 10 000, 10 000–50 000, över 50 000 kr), tid i kvartal eller år, ort inte alls.
+- **Visa bara grupper.** Ett utfall visas först när minst fem liknande fall finns för samma borgenär och kategori, så att ingen kan kännas igen. Små borgenärer slås ihop till "övriga".
+- **Skilj insamling från publicering.** Svaren från formuläret ligger hos samordnarna, publiceras aldrig råa och raderas när de räknats in i statistiken.
+- **Frivilligt och utan fullmakt.** Att dela utfall är ett eget, frivilligt samtycke, aldrig ett villkor för att få hjälp.
+- **Anonymt på riktigt.** Att byta ut namn mot en kod räcker inte, sådana uppgifter är fortfarande personuppgifter enligt GDPR. Det som publiceras ska inte gå att koppla tillbaka till en person ens med andra källor.
+
+Exakt hur detta görs bör granskas av någon med kunskap om dataskydd innan något samlas in.
+
 ## Vad som stoppar, eller borde stoppa
 - **Tillstånd för krediter.** Sedan 1 juli 2025 får bara kreditinstitut (banker och kreditmarknadsbolag) lämna eller förmedla krediter till konsumenter. En ideell förening kan alltså inte ordna lån åt medlemmar, och kanske inte ens hänvisa mot ersättning. Var gränsen för "förmedla" går måste kontrolleras.
 - **Skärpt kreditprövning.** Den nya lagen kräver grundligare kontroll av inkomster, utgifter och skulder. Den som redan är hårt skuldsatt får sällan ett nytt lån, och det är ofta rätt.
 - **Inkassotillstånd.** Den som driver in fordringar behöver tillstånd. Communityt ska företräda gäldenärer, inte borgenärer, men gränser bör kontrolleras.
 - **Juridisk rådgivning och ansvar.** Vem som helst får ge råd, men ett felaktigt råd kan kosta personen mycket. Allt ska vara försiktigt och hänvisa till kommunens rådgivning.
 - **Risk att förvärra.** Ett ackord betalat med ett nytt dyrt lån, eller ett ackord på en skuld när skuldsanering vore bättre, gör läget sämre. Borgen mellan medlemmar ska inte förekomma.
-- **Integritet.** En databas över utfall innehåller känsliga uppgifter. Den måste vara anonym på riktigt och byggas så att ingen kan pekas ut.
+- **Integritet.** En databas över utfall innehåller känsliga uppgifter. Se [Anonymisering av utfall](#anonymisering-av-utfall).
 
 ## Vad vi vet
 | Fakta | Källa |
@@ -62,7 +74,7 @@ JAK Medlemsbank visar att en medlemsägd bank går att driva i Sverige. Att star
 
 ## Hur det kan prövas
 1. **Fråga FI** skriftligt om var gränsen för kreditförmedling går för en ideell förening som hänvisar utan ersättning.
-2. **Samla utfall manuellt.** Be communityt dela anonyma erfarenheter av ackord och betalningsplaner i ett enkelt formulär. Inga namn, inga personnummer.
+2. **Samla utfall manuellt.** Be communityt dela anonyma erfarenheter av ackord och betalningsplaner i ett enkelt formulär, enligt reglerna under [Anonymisering av utfall](#anonymisering-av-utfall).
 3. **Ett brev till tre inkassobolag** med frågan om de tar emot strukturerade förslag om betalningsplaner från en ideell förening med fullmakt.
 4. **Prata med en kommunal budget- och skuldrådgivare** om vilka borgenärer som brukar gå med på ackord och vad som avgör.
 
