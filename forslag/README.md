@@ -23,5 +23,6 @@ Startpunkten är frågan om **inhämtning**: hur får man en samlad bild av någ
 | 04 | [Uppladdning](04-uppladdning.md) | Skärmbilder och PDF:er som AI tolkar | Utkast |
 | 05 | [Open Banking](05-open-banking.md) | Transaktioner via bankens API | Utkast |
 | 06 | [Skuldsanering](06-skuldsanering.md) | Stöd från kartläggning till färdigt underlag för ansökan | Utkast |
+| 07 | [Gemensam förhandling](07-gemensam-forhandling.md) | Hävstänger en grupp har mot borgenärer, och vad som stoppar | Utkast, idéstadium |
 
 Saknas något? Förslag om coachning, budget, community, påminnelser, tillgänglighet och mycket annat är lika välkomna.
