@@ -62,7 +62,7 @@ Det finns ingen knapp som hämtar alla ens skulder. Banker har API (Open Banking
 | [Uppladdning](forslag/04-uppladdning.md) | Skärmbilder och PDF:er som AI tolkar | Enkelt, men kräver ork |
 | [Open Banking](forslag/05-open-banking.md) | Transaktioner via bankens API med samtycke | Tillståndsfråga |
 | [Skuldsanering](forslag/06-skuldsanering.md) | Från kartläggning till färdigt underlag för ansökan | Eget spår |
-| [Gemensam förhandling](forslag/07-gemensam-forhandling.md) | Vad en grupp har som en ensam saknar mot borgenärer | Idéstadium |
+| [Gemensam förhandling](forslag/08-gemensam-forhandling.md) | Vad en grupp har som en ensam saknar mot borgenärer | Idéstadium |
 
 Har du ett bättre förslag? Det är precis det vi letar efter.
 

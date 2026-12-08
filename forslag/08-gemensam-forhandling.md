@@ -1,6 +1,6 @@
-# 07. Gemensam förhandling: vad en grupp har som en ensam inte har
+# 08. Gemensam förhandling: vad en grupp har som en ensam inte har
 
-> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/07-gemensam-forhandling.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
+> 📝 **Utkast.** Den här texten är ett första förslag och öppen för ändring. [Föreslå en ändring](https://github.com/joelkvarnsmyr/skuldfri/edit/main/forslag/08-gemensam-forhandling.md) eller [diskutera den](https://github.com/joelkvarnsmyr/skuldfri/issues/new/choose).
 
 **Läge:** Utkast, idéstadium
 **Diskussion:** [starta en](https://github.com/joelkvarnsmyr/skuldfri/issues/new?template=forslag.yml)
