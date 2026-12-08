@@ -23,5 +23,6 @@ Startpunkten är frågan om **inhämtning**: hur får man en samlad bild av någ
 | 04 | [Uppladdning](04-uppladdning.md) | Skärmbilder och PDF:er som AI tolkar | Utkast |
 | 05 | [Open Banking](05-open-banking.md) | Transaktioner via bankens API | Utkast |
 | 06 | [Skuldsanering](06-skuldsanering.md) | Stöd från kartläggning till färdigt underlag för ansökan | Utkast |
+| 07 | [Motorvägar](07-motorvagar.md) | Gemensam infrastruktur i stället för en tjänst: pärm, metoder och överlämning som fungerar med alla AI och människor | Utkast |
 
 Saknas något? Förslag om coachning, budget, community, påminnelser, tillgänglighet och mycket annat är lika välkomna.

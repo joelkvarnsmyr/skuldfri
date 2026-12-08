@@ -28,6 +28,7 @@ Flera får gärna utforska samma problem på olika sätt samtidigt. Alla labb ut
 | [webblasartillagg](webblasartillagg/) | Kan ett tillägg i den egna webbläsaren läsa av skuldsaldon tryggt och enkelt? | [03](../forslag/03-webblasartillagg.md) | Öppet, söker deltagare |
 | [uppladdning-ai](uppladdning-ai/) | Hur bra tolkar AI riktiga kravbrev och utdrag, och hur lätt kan uppladdningen bli? | [04](../forslag/04-uppladdning.md) | Öppet, söker deltagare |
 | [fullmakt-och-brev](fullmakt-och-brev/) | Vad händer när man begär ut sina uppgifter skriftligt med fullmakt: vem svarar, hur snabbt, med vad? | [01](../forslag/01-fullmakt-och-brev.md) | Öppet, söker deltagare |
+| [motorvagar](motorvagar/) | Kan vi bygga gemensam infrastruktur (pärm, metoder, spelregler, överlämning) som fungerar oavsett AI-leverantör eller människa? | [07](../forslag/07-motorvagar.md) | Öppet, söker deltagare |
 
 Vill du starta ett eget labb? Kopiera [MALL.md](MALL.md) till `labb/<ditt-namn>/README.md` och öppna en pull request, eller beskriv det i en issue med etiketten `labb`.
 
